@@ -1,12 +1,12 @@
 
 /**
- * @description: Lập trình hướng đối tượng 
+ * @description: SecondPrj
  * @author: Bùi Minh Phong
  * @version: 1.0
  * @created: 27/08/2025 10:15:22 PM
  */
 
-package iuh.fit.khmt.oop;
+package iuh.fit.cs.oop;
 public class Rectangle {
 	private double Width;
 	private double Length;
