@@ -1,3 +1,4 @@
+package iuh.fit.cs.oop;
 /**
  * @description: SecondPrj 
  * @author: Bùi Minh Phong
@@ -5,7 +6,6 @@
  * @created: 27/08/2025 10:18:02 PM
  */
 
-package iuh.fit.cs.oop;
 import java.util.Scanner;
 public class TestRectangle {
 

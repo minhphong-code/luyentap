@@ -1,3 +1,4 @@
+package iuh.fit.cs.oop;
 /**
  * @description: CoursePrj 
  * @author: Bùi Minh Phong
@@ -5,7 +6,6 @@
  * @created: 28/08/2025 4:40:25 PM
  */
 
-package iuh.fit.cs.oop;
 public class Course{
 	private String id;
 	private String title;

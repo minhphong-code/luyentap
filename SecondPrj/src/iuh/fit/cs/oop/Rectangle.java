@@ -1,4 +1,4 @@
-
+package iuh.fit.cs.oop;
 /**
  * @description: SecondPrj
  * @author: Bùi Minh Phong
@@ -6,7 +6,6 @@
  * @created: 27/08/2025 10:15:22 PM
  */
 
-package iuh.fit.cs.oop;
 public class Rectangle {
 	private double Width;
 	private double Length;

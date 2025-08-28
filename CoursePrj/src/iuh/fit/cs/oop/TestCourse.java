@@ -1,11 +1,10 @@
+package iuh.fit.cs.oop;
 /**
  * @description: CoursePrj
  * @author: Bùi Minh Phong
  * @version: 1.0
  * @created: 28/08/2025 4:45:12 PM
  */
-
-package iuh.fit.cs.oop;
 
 import java.util.Scanner;
 import java.util.ArrayList;

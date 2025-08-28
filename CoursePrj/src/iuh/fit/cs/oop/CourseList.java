@@ -1,3 +1,4 @@
+package iuh.fit.cs.oop;
 /**
  * @description: CoursePrj
  * @author: Bùi Minh Phong
@@ -5,7 +6,6 @@
  * @created: 28/08/2025 4:43:25 PM
  */
 
-package iuh.fit.cs.oop;
 import java.util.ArrayList;
 
 public class CourseList {
